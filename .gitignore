@@ -14,3 +14,6 @@ Cargo.lock
 *.pdb
 /rc
 mutants.out*
+
+# target is a symlink to an external cargo-target dir; it dangles on the CI runner
+target
